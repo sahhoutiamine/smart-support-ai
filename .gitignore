@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained models
+models/lora/*
+models/qlora/*
+!models/lora/.gitkeep
+!models/qlora/.gitkeep
+
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Training checkpoints
+checkpoint-*/
+checkpoints/
+outputs/
+runs/
+wandb/
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db

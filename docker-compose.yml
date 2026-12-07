@@ -1,0 +1,59 @@
+services:
+
+  jupyter:
+    build:
+      context: .
+      target: jupyter
+    container_name: support-llm-jupyter
+    ports:
+      - "127.0.0.1:8888:8888"
+    volumes:
+      - ./:/workspace
+      - huggingface_cache:/root/.cache/huggingface
+    working_dir: /workspace
+
+  streamlit:
+    build:
+      context: .
+      target: streamlit
+    container_name: support-llm-app
+    profiles:
+      - app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./app:/workspace/app
+    environment:
+      - VLLM_BASE_URL=${VLLM_BASE_URL:-http://vllm:8000/v1}
+      - MODEL_NAME=support-llm
+
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: support-llm-server
+    profiles:
+      - gpu
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./models:/models
+      - huggingface_cache:/root/.cache/huggingface
+    command:
+      - --model
+      - Qwen/Qwen2.5-1.5B-Instruct
+      - --served-model-name
+      - support-llm
+      - --max-model-len
+      - "2048"
+      - --gpu-memory-utilization
+      - "0.85"
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  huggingface_cache:

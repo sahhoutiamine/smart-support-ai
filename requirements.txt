@@ -1,0 +1,40 @@
+# Data preprocessing
+numpy
+pandas
+datasets
+scikit-learn
+nltk
+
+# Visualization
+matplotlib
+seaborn
+
+# LLM
+torch
+transformers
+accelerate
+tokenizers
+sentencepiece
+
+# Fine-tuning
+peft
+trl
+bitsandbytes
+
+# Evaluation
+evaluate
+sacrebleu
+rouge-score
+bert-score
+
+# Monitoring
+tensorboard
+
+# Application
+streamlit
+requests
+openai
+
+# Jupyter
+jupyterlab
+ipykernel
