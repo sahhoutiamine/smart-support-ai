@@ -42,6 +42,10 @@ FROM base AS streamlit
 
 RUN pip install --no-cache-dir streamlit requests openai
 
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+
+RUN pip install --no-cache-dir transformers safetensors
+
 COPY app/ ./app/
 
 EXPOSE 8501
