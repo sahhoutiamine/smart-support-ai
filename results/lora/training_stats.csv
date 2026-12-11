@@ -1,0 +1,2 @@
+run,epochs,train_examples,max_length,training_seconds,peak_allocated_vram_gib,best_validation_loss
+lora,10,19419,256,3105.724546951009,11.884320735931396,0.5493687987327576
