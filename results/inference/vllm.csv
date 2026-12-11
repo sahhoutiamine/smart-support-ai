@@ -1,0 +1,15 @@
+engine,latency_s,ttft_s,tokens,answer,peak_gpu_gib
+vLLM,0.3195673579466529,0.017333507945295423,76,"I'll take care of it! I can assist you in checking the withdrawal charges for your account. To do so, please log into your online account and navigate to the ""Fee Details"" section. There, you will find all the necessary information regarding any fees associated with early termination. If you have any further questions or need additional assistance, feel free to let me know.",24.0966796875
+vLLM,0.41262466000625864,0.017507057986222208,99,"No worries at all! I'm here to guide you through the process of creating a {{Account Type}} account. To get started, could you please provide me with your full name, email address, and a preferred username? Once I have these details, I'll walk you step-by-step on how to set up your new {{Account Type}} account. Rest assured that we prioritize security and privacy, so your information will be handled with utmost care. Let's embark on this journey together!",24.0966796875
+vLLM,0.4959748630062677,0.0172596619813703,120,"We appreciate you reaching out to us regarding the error you encountered during the sign-up process. Your proactive approach in notifying us about this issue allows us to address it promptly and ensure a seamless experience for all our users. To better assist you, could you please provide more details about the specific error message or any other relevant information? This will enable us to investigate the matter thoroughly and find a suitable solution. We value your feedback as it helps us improve our services and make them even more user-friendly. Thank you for bringing this to our attention, and we look forward to resolving this issue for you.",24.0966796875
+vLLM,0.529586209973786,0.016986112983431667,128,"I've understood you're looking for guidance on how to submit your delivery address. To ensure a smooth process, please follow these steps:
+
+1. Log in to your account.
+2. Navigate to the 'My Account' or 'Profile' section.
+3. Look for the 'Shipping Addresses' or similar option.
+4. Select the option to 'Add New Address' or 'Edit Shipping Addresses'.
+5. Enter the details of your delivery address accurately.
+6. Double-check all the information before saving.
+
+If you encounter any issues during this process or if there's anything specific you'd like further assistance with, please don't hesitate to let",24.0966796875
+vLLM,0.29031121998559684,0.01756406098138541,69,"We understand your curiosity regarding the shipping periods for our products. To provide you with accurate information, could you please specify which product you would like to inquire about? Once we have that detail, we can give you an estimated delivery time frame. Your satisfaction is our top priority, and we're here to assist you every step of the way!",24.0966796875
