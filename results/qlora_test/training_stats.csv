@@ -1,0 +1,2 @@
+run,epochs,train_examples,max_length,training_seconds,peak_allocated_vram_gib,best_validation_loss
+qlora_test,1,128,256,4.687075828958768,17.072381496429443,2.3463797569274902
