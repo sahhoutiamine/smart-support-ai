@@ -1,0 +1,5 @@
+loss,grad_norm,learning_rate,entropy,mean_token_accuracy,num_tokens,epoch,step,eval_loss,eval_runtime,eval_samples_per_second,eval_steps_per_second,eval_entropy,eval_mean_token_accuracy,eval_num_tokens,train_runtime,train_samples_per_second,train_steps_per_second,total_flos,train_loss
+2.428699016571045,1.430615782737732,0.0002,1.3626248389482498,0.5310885347425938,1420.0,0.0625,1,,,,,,,,,,,,
+2.368814892239041,1.3341695070266724,8.75e-05,1.5087549173169665,0.5426204233533807,13318.0,0.625,10,,,,,,,,,,,,
+,,,,,,1.0,16,2.1967062950134277,1.2544,25.51,25.51,1.5920187085866928,0.5569211319088936,21521.0,,,,,
+,,,,,,1.0,16,,,,,,,,33.0173,3.877,0.485,169339728774144.0,2.2626068890094757
